@@ -1,0 +1,46 @@
+.tajweed-text {
+  /* === Tajweed Colors (Madani / Quran.com Standard) === */
+  --hamza-wasl-color: #AAAAAA;            /* Hamzat ul Wasl */
+  --silent-color: #AAAAAA;                /* Silent (sukun, laam shamsiyyah) */
+  --laam-shamsiyah-color: #AAAAAA;        /* Lam Shamsiyyah */
+
+  --madda-normal-color: #537FFF;          /* Normal Prolongation (2 vowels) */
+  --madda-permissible-color: #4050FF;     /* Permissible Prolongation (2, 4, 6 vowels) */
+  --madda-obligatory-color: #2144C1;      /* Obligatory Prolongation (4-5 vowels) */
+  --madda-necessary-color: #000EBC;       /* Necessary Prolongation (6 vowels) */
+
+  --qalaqah-color: #DD0008;               /* Qalqalah (echoing sound) */
+  --ikhfa-shafawi-color: #D500B7;         /* Ikhfa Shafawi (with Meem) */
+  --ikhfa-color: #9400A8;                 /* Ikhfa (general concealment) */
+  --idgham-shafawi-color: #58B800;        /* Idgham Shafawi (with Meem) */
+  --iqlab-color: #26BFFD;                 /* Iqlab (Nun to Meem before Ba) */
+  --idgham-with-ghunnah-color: #169777;   /* Idgham with Ghunnah */
+  --idgham-without-ghunnah-color: #169200;/* Idgham without Ghunnah */
+  --idgham-mutajanisayn-color: #A1A1A1;   /* Idgham Mutajanisayn */
+  --idgham-mutaqaribayn-color: #A1A1A1;   /* Idgham Mutaqaribayn */
+  --ghunnah-color: #FF7E1E;               /* Ghunnah (nasal sound, 2 vowels) */
+
+  --tajweed-font-weight: 600;
+}
+
+/* === Rule Classes === */
+.tajweed-text .hamza-wasl          { color: var(--hamza-wasl-color); }
+.tajweed-text .silent,
+.tajweed-text .laam-shamsiyah      { color: var(--silent-color); opacity: 0.9; }
+.tajweed-text .madda-normal        { color: var(--madda-normal-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .madda-permissible   { color: var(--madda-permissible-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .madda-obligatory    { color: var(--madda-obligatory-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .madda-necessary     { color: var(--madda-necessary-color); font-weight: var(--tajweed-font-weight); }
+
+.tajweed-text .qalaqah             { color: var(--qalaqah-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .ikhfa-shafawi       { color: var(--ikhfa-shafawi-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .ikhfa               { color: var(--ikhfa-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .idgham-shafawi      { color: var(--idgham-shafawi-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .iqlab               { color: var(--iqlab-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .idgham-with-ghunnah { color: var(--idgham-with-ghunnah-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .idgham-without-ghunnah { color: var(--idgham-without-ghunnah-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .idgham-mutajanisayn,
+.tajweed-text .idgham-mutaqaribayn { color: var(--idgham-mutajanisayn-color); font-weight: var(--tajweed-font-weight); }
+.tajweed-text .ghunnah             { color: var(--ghunnah-color); font-weight: var(--tajweed-font-weight); }
+
+.tajweed-text span { padding: 0 0.02rem; }
